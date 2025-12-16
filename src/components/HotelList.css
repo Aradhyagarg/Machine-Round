@@ -1,0 +1,13 @@
+.hotel-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.hotel-list-loading,
+.hotel-list-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #888888;
+    font-size: 16px;
+}
